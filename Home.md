@@ -20,4 +20,4 @@
 `$host = 'localhost';`<br/>
 `$showPDOErrors = false;`<br/>
 Modify the contents as appropriate for your installation.
-3. Edit the file **variables.php* in the repo. Set the name for your bookgroup in variable $bookgroup_name.
+3. Edit the file **variables.php** in the repo. Set the name for your bookgroup in variable $bookgroup_name.
